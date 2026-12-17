@@ -57,4 +57,4 @@ IPs classified as brute force (≥5 authentication failures):
 
 ## Team
 
-Nuno Cardoso, Mayã Mendes and LoZFuzzion.
+Nuno Cardoso, Mayã Mendes and Gonçalo Braga.
